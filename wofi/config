@@ -1,0 +1,5 @@
+show=drun
+prompt=Applications
+width=15%
+height=40%
+style=~/.config/wofi/style.css
